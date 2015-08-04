@@ -1,6 +1,3 @@
-kanbanのwikiです
-
-----
 ### kanbanとは
 
 kanbanするアプリです。
