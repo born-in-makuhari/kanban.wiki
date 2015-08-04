@@ -37,9 +37,11 @@ osx 10.1x.x
     go get github.com/onsi/gomega
     # fot grunt (scss precompile)
     npm install
+    bundle install
 
 ### 動作確認
 
+    grunt
     go test
     go run main.go # http://localhost:8000で確認
 
