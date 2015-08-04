@@ -5,7 +5,7 @@ osx 10.1x.x
 - goをインストール
 - GOPATHを設定
 - kanbanをclone
-- テストに必要なパッケージのインストール
+- 必要なパッケージのインストール
 - 動作確認
 
 # How to
@@ -30,10 +30,13 @@ osx 10.1x.x
     cd kanban
     go get
 
-### テストに必要なパッケージのインストール
+### 必要なパッケージのインストール
 
-    go get github.com/onsi/ginkgo
+    # fot test
+    go get github.com/onsi/ginkg
     go get github.com/onsi/gomega
+    # fot grunt (scss precompile)
+    npm install
 
 ### 動作確認
 
