@@ -7,6 +7,7 @@ osx 10.1x.x
 - kanbanをclone
 - 必要なパッケージのインストール
 - 動作確認
+- スタイリング→コミット
 
 # How to
 
@@ -28,21 +29,29 @@ osx 10.1x.x
     cd src/github.com/born-in-makuhari/
     git clone https://github.com/born-in-makuhari/kanban.git
     cd kanban
-    go get
 
 ### 必要なパッケージのインストール
 
+    # for server
+    go get
     # fot test
     go get github.com/onsi/ginkg
     go get github.com/onsi/gomega
-    # fot grunt (scss precompile)
+    # fot compass (to precompile scss)
     npm install
     bundle install
 
 ### 動作確認
 
-    grunt
     go test
     go run main.go # http://localhost:8000で確認
+
+### スタイリング→コミット
+
+    vi sass/styles.scss
+    bundle exec compass compile
+
+    git add sass/styles.scss
+    git add public/css/styles.css
 
 以上
